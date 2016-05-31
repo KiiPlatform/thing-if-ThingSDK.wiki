@@ -10,4 +10,4 @@
 ## ...
 
 ## 参考リンク
-[Alljoynのドキュメント](https://allseenalliance.org/framework/documentation/develop/tutorial/arduino-and-gt202) によるとGT2020へFreeRTOS環境のArduino上で走るAlljoynアプリをインストールし実行するための環境構築の話があった。
+[Alljoynのドキュメント](https://allseenalliance.org/framework/documentation/develop/tutorial/arduino-and-gt202) によるとGT2020へFreeRTOS上のArduino環境で走るAlljoynアプリをインストールし実行するための環境構築の話があった。
