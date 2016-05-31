@@ -8,6 +8,7 @@
  [ここ](http://www.freertos.org/FreeRTOS-Windows-Simulator-Emulator-for-Visual-Studio-and-Eclipse-MingW.html) によるとVisual Studio Community 2015なら特に何もせずにシミュレータが動く模様。実際にFreeRTOS/Demo/WIN32-MSVCを実行してコマンドプロンプトにて動作しているのを確認した。
 
  Linux向けシミュレータについては [ここ](http://www.freertos.org/FreeRTOS-simulator-for-Linux.html) を参照。
+ただし、現状Macだとmqueueを自前で用意する必要があり、Ubuntu(14.04)ではmqueue系の関数のリンクに失敗している。
 
 ## ...
 
