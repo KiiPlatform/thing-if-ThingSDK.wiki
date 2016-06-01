@@ -13,5 +13,9 @@
 ## ...
 
 ## 参考リンク
+* GT202  
 [Alljoynのドキュメント](https://allseenalliance.org/framework/documentation/develop/tutorial/arduino-and-gt202) によるとGT2020へFreeRTOS上のArduino環境で走るAlljoynアプリをインストールし実行するための環境構築の話があった。
 [ここのQCA4002 Based Modules](https://developer.qualcomm.com/hardware/qca4002-4)によるとGT202に`STMicroelectronics Nucleo F411RE`ボードをつけるとFreeRTOS用の構成にできるようだ。
+
+* Raspberry－Pi  
+[RaspberryPi-FreeRTOS](https://github.com/jameswalmsley/RaspberryPi-FreeRTOS)にてFreeRTOSのラズベリーパイ向けのPortが存在する。
