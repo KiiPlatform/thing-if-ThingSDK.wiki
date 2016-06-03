@@ -18,4 +18,4 @@
 [ここのQCA4002 Based Modules](https://developer.qualcomm.com/hardware/qca4002-4)によるとGT202に`STMicroelectronics Nucleo F411RE`ボードをつけるとFreeRTOS用の構成にできるようだ。
 
 * Raspberry－Pi  
-[RaspberryPi-FreeRTOS](https://github.com/jameswalmsley/RaspberryPi-FreeRTOS)にてFreeRTOSのラズベリーパイ向けのPortが存在する。
+[RaspberryPi-FreeRTOS](https://github.com/jameswalmsley/RaspberryPi-FreeRTOS)にてFreeRTOSのラズベリーパイ向けのPortが存在する。ただし、最終更新日からWifiモジュールのあるPi3には対応していない可能性があり、Pi、Pi2にUSBWifiモジュールを指し、自前でドライブさせないといけないかもしれない。
