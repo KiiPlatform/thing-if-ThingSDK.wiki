@@ -19,3 +19,6 @@
 
 * Raspberry－Pi  
 [RaspberryPi-FreeRTOS](https://github.com/jameswalmsley/RaspberryPi-FreeRTOS)にてFreeRTOSのラズベリーパイ向けのPortが存在する。ただし、最終更新日やコード内容からWifiモジュールのあるPi3には対応していない可能性があり、Pi、Pi2にUSB-Wifiモジュールを指し、自前でドライブさせないと(自前でドライバコードを用意する)いけないかもしれない。
+
+* CC3200  
+[CC3200のサイト](http://www.tij.co.jp/tool/jp/cc3200sdk#Technical Documents)の技術資料のプログラミングガイドによるとexampleフォルダ内にFreeRTOSのデモアプリが存在し、FreeRTOS v8.0.1をサポートしている。CC3200SDKのダウンロードには登録が必要。また登録後のダウンロード時にある種の誓約があるので注意。
