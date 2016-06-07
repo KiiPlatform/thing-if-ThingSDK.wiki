@@ -11,7 +11,7 @@
 ただし、現状Macだとmqueueを自前で用意する必要があり、Ubuntu(14.04 TLS)ではmqueue系の関数のリンクに失敗している。
 
 ## FreeRTOS+TCP
-[FreeRTOS+TCP](http://www.freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_TCP/index.html) 
+[FreeRTOS+TCP](http://www.freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_TCP/index.html) にて入手できる。基本的にFreeRTOSのソースコードに追加する形で利用するようだ。[Embedded_Ethernet_Porting](http://www.freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_TCP/Embedded_Ethernet_Porting.html)によれば`xNetworkInterfaceInitialise()`と`xNetworkInterfaceOutput()`をポーティングすればソケットなどが利用できる模様。
 
 ## ...
 
