@@ -27,3 +27,6 @@
 [CC3200のサイト](http://www.tij.co.jp/tool/jp/cc3200sdk#Technical Documents)の技術資料のプログラミングガイドによるとexampleフォルダ内にFreeRTOSのデモアプリが存在し、FreeRTOS v8.0.1をサポートしている。CC3200SDKのダウンロードには登録が必要。また登録後のダウンロード時にある種の誓約(犯罪などに使わないなどの宣言)があるので注意。FreeRTOSでタスク周りの管理は行えるようだが、通信周り(ソケット)はsl_socket(CC3200SDK内に定義済み)を使用している。FreeRTOS_socketにするには一段ラッパーをかませる必要がありそうだ。
 FreeRTOS+TCPの通信周りのポートはソケットより低レベルでのポートを行う必要があるので、FreeRTOS_socketでsl_socketをラップするのは無理な模様。FreeRTOS+TCPを使う場合CC3200用ポートをゼロから作る必要がある。(CC3200用のソケットライブラリがあるため、そもそもポートされていないみたい。)
 またはThingSDKのソケットCB部分で使い分けるような方法を取るべきか。
+
+* FRDM K22F
+[FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F?)
