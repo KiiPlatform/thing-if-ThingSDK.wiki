@@ -29,5 +29,5 @@ FreeRTOS+TCPの通信周りのポートはソケットより低レベルでの�
 またはThingSDKのソケットCB部分で使い分けるような方法を取るべきか。
 
 * FRDM K22F  
-[FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F?)にドキュメントなどが一色ある。
+[FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F?)にドキュメントなどが一式ある。
 IDEは[Kinetis Design Studio](http://www.nxp.com/ja/products/software-and-tools/run-time-software/kinetis-software-and-tools/ides-for-kinetis-mcus/kinetis-design-studio-integrated-development-environment-ide:KDS_IDE#)(EclipseベースのIDE)を使用する。ダウンロードの際に登録が必要。
