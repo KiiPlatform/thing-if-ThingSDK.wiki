@@ -13,6 +13,17 @@
 ## FreeRTOS+TCP
 [FreeRTOS+TCP](http://www.freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_TCP/index.html) にて入手できる。基本的にFreeRTOSのソースコードに追加する形で利用するようだ。[Embedded_Ethernet_Porting](http://www.freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_TCP/Embedded_Ethernet_Porting.html)によれば`xNetworkInterfaceInitialise()`と`xNetworkInterfaceOutput()`をポーティングすればソケットなどが利用できる模様。
 
+## CC3200 SimpleLinkのサンプル実行
+
+### FreeRTOS デモアプリ
+
+特につまるところもなく、SimpleLink上で実行できた。
+
+### TCPソケット デモアプリ
+
+通信先APの設定がアプリ内でもできるはずだが、そもそもデフォルト(コード埋め込みの`cc3200demo`)につなぎにいくと一切進まない(タイムアウトしない)のでコードを書き換える必要あり。`common.h`のSSID_NAMEなどを変更した。
+通信相手として自分のPCを指定する際に[iperf](https://iperf.fr/)が必要となるので別途ダウンロード。iperf起動(-tオプションは使えなかった。起動コマンド:iperf3.exe -s　-i 1)後、そのポート番号とPCのIPアドレスをアプリ内で設定し`Send TCP packets.`を行うとiperf側に反応があり()、SimpleLink側で送信成功のメッセージが出た。
+
 ## ...
 
 ## 参考リンク
