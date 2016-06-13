@@ -15,14 +15,14 @@
 
 ## CC3200 SimpleLinkのサンプル実行
 
-### FreeRTOS デモアプリ
+### [FreeRTOS デモアプリ](http://processors.wiki.ti.com/index.php/CC32xx_FreeRTOS_Application)
 
 特につまるところもなく、SimpleLink上で実行できた。
 
-### TCPソケット デモアプリ
+### [TCPソケット デモアプリ](http://processors.wiki.ti.com/index.php/CC32xx_TCP_Socket_Application)
 
-通信先APの設定がアプリ内でもできるはずだが、そもそもデフォルト(コード埋め込みの`cc3200demo`)につなぎにいくと一切進まない(タイムアウトしない)のでコードを書き換える必要あり。`common.h`のSSID_NAMEなどを変更した。
-通信相手として自分のPCを指定する際に[iperf](https://iperf.fr/)が必要となるので別途ダウンロード。iperf起動(-tオプションは使えなかった。起動コマンド:iperf3.exe -s　-i 1)後、そのポート番号とPCのIPアドレスをアプリ内で設定し`Send TCP packets.`を行うとiperf側に反応があり()、SimpleLink側で送信成功のメッセージが出た。
+通信先APの設定がアプリ内でもできるはずだが、そもそもデフォルト(コード埋め込みの`cc3200demo`)につなぎにいくと一切進まない(タイムアウトしない)のでコードを書き換える必要があり、`common.h`のSSID_NAMEなどを変更した。
+通信相手として自分のPCを指定する際に[iperf](https://iperf.fr/)が必要となるので別途ダウンロード。iperf起動(-tオプションは使えなかった。起動コマンド:iperf3.exe -s　-i 1)後、そのポート番号とPCのIPアドレスをアプリ内で設定し`Send TCP packets.`を行うとiperf側に反応があり(ただしWarningが出ている)、SimpleLink側で送信成功のメッセージが出た。
 
 ## ...
 
