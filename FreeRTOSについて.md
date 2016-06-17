@@ -26,6 +26,11 @@
 
 ## [SimpleLink CC32XX API ドキュメント](http://software-dl.ti.com/ecs/cc31xx/APIs/public/cc32xx_simplelink/latest/html/index.html)
 
+## ビルド時のエラー対応
+
+### no definition for "__write" [referenced from putchar.o(dl7M_tln.a)]
+GCC環境なら[ここ](http://community.silabs.com/t5/32-bit-MCU/Error-Li005-no-definition-for-quot-write-quot-referenced-from/td-p/130622)、IARIDEなら[ここ](https://www.iar.com/Support/resources/articles/overriding-and-redirecting-library-modules/)を参考に解消。
+
 ## ...
 
 ## 参考リンク
