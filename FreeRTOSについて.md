@@ -31,6 +31,10 @@
 ### no definition for "__write" [referenced from putchar.o(dl7M_tln.a)]
 GCC環境なら[ここ](http://community.silabs.com/t5/32-bit-MCU/Error-Li005-no-definition-for-quot-write-quot-referenced-from/td-p/130622)、IARIDEなら[ここ](https://www.iar.com/Support/resources/articles/overriding-and-redirecting-library-modules/)を参考に解消。
 
+## Code Composer Studio(CCS)
+TIのEclipseベースのIDE。[ホームページ](http://www.tij.co.jp/lsds/ti_ja/dsp/support/dev_tool/ccs_overview.page)。
+16KBまでのバイナリサイズ制限のある無償ライセンスと90日分の評価用フル機能ライセンスがある模様。
+
 ## ...
 
 ## 参考リンク
