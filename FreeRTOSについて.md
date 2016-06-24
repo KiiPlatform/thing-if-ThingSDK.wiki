@@ -35,6 +35,9 @@ GCC環境なら[ここ](http://community.silabs.com/t5/32-bit-MCU/Error-Li005-no
 TIのEclipseベースのIDE。[ホームページ](http://www.tij.co.jp/lsds/ti_ja/dsp/support/dev_tool/ccs_overview.page)。
 16KBまでのバイナリサイズ制限のある無償ライセンスと90日分の評価用フル機能ライセンスがある模様。
 
+### アプリ実行時の注意
+TeraTermを使用している場合、COMポートをTeraTermで使用しているとCCSからCC3200へのバイナリ転送が失敗する。バイナリ転送が終わるまで(mainの始めでブレイクするまで)はTeraTermのCOMポートを別のものにして、ブレイク再開する前にCC3200のCOMポートに戻すひと手間が実行のたびに必要だった。
+
 ## ...
 
 ## 参考リンク
