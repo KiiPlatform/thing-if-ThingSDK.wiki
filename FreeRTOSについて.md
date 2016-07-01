@@ -56,3 +56,22 @@ FreeRTOS+TCPの通信周りのポートはソケットより低レベルでの�
 * FRDM K22F  
 [FRDM-K22F](http://www.nxp.com/products/software-and-tools/hardware-development-tools/freedom-development-boards/freescale-freedom-development-platform-for-kinetis-k22-mcus:FRDM-K22F?)にドキュメントなどが一式ある。
 IDEは[Kinetis Design Studio](http://www.nxp.com/ja/products/software-and-tools/run-time-software/kinetis-software-and-tools/ides-for-kinetis-mcus/kinetis-design-studio-integrated-development-environment-ide:KDS_IDE#)(EclipseベースのIDE)を使用する。ダウンロードの際に登録が必要。
+
+### メモ(ファイル削除に伴う退避)
+今はまだメモ書き
+
+cc3200-sdk/example下にfreertos_thingsdk_demoを配置
+freertos_thingsdk_demo下でthing-if-ThingSDKを同名フォルダでclone
+thing-if-ThingSDK/kii/TI/CC3200/wlan_station/kii下のREADME.mdの注意書きの通りに編集、あとkii_json.cでEINVAL関連のエラーが出るのでsocket.hをインクルードした。
+これでIARではビルド自体は出来た。
+
+no definition for "__write" [referenced from putchar.o(dl7M_tln.a)]
+実際にThingSDKのAPIを利用したら上記エラーが出た。
+これはIARの環境だとwrite.c(IAR Workbenchをインストールした所にある)を直接ワークスペースに含めて対処するとIARの公式見解があった。(詳しくはWikiに記述)
+
+KII_JSON_FIXED_TOKEN_NUMについては前述のREADME.mdの値(20)では足らなくなっていた。今のRestAPIの応答では最低27いる模様。安全マージンで30に変更した。
+MQTT越しにコマンドを扱う際は30では足らなかったので40へ増量。
+
+KIIPUSH_TASK_STK_SIZEが2048だとaction_handler内で足らなくなるので4096まで増やすっ必要があった。
+また、kii_thing_if.c内のprv_update_statusタスクを作成する際のスタックサイズが8バイトと圧倒的に少ないのでこれを1024バイトへ変更した。(3ヶ所あるのですべて変更)
+IAR環境なら1024で十分だったがCCS環境だとそれでは足りないので2048まで変更した。
